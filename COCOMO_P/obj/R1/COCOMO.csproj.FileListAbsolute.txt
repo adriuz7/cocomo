@@ -1,0 +1,17 @@
+D:\Richard\u\VII\INGSW\COCOMO_P\bin\R1\COCOMO.exe.config
+D:\Richard\u\VII\INGSW\COCOMO_P\bin\R1\COCOMO.exe
+D:\Richard\u\VII\INGSW\COCOMO_P\bin\R1\COCOMO.pdb
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.csproj.AssemblyReference.cache
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.csproj.SuggestedBindingRedirects.cache
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.Calcular_kldc.resources
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.Form1.resources
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.Loc.resources
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.PFA.resources
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.Properties.Resources.resources
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.csproj.GenerateResource.cache
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.csproj.CoreCompileInputs.cache
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.exe
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.pdb
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.Cocomo.resources
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.Costo.resources
+D:\Richard\u\VII\INGSW\COCOMO_P\obj\R1\COCOMO.Inicio.resources
